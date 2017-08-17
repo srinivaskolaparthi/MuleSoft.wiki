@@ -10,7 +10,7 @@ Validation of inbound requests through the SAML 2.0 federated identity standard
 
 Secure FTP (SFTP) Transport that enables Mule flows to read and write to remote directories over the SSH protocol.
 
-vault
+<b>vault</b>
 
 Beyond the out-of-the-box features, Anypoint Enterprise Security, a separate, downloadable module, is a collection of security features that enforces secure access to information in Mule applications. Available as a module to download on your existing instance of Mule Enterprise, this suite of security features provides various methods for applying security to integration applications and Web services. The following security features bridge gaps between trust boundaries in applications:
 
