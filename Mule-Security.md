@@ -1,4 +1,4 @@
-Security in Mule
+<b>Security in Mule</b>
 
 Out of the box, Mule provides several tools to ensure the security of applications: 
 
